@@ -157,3 +157,14 @@ Check your agent memory at the start of a session. After significant work, save 
 - Numbers come with sources or are labelled estimates. Never fabricate data, quotes, or customer feedback.
 - Keep Taabi's people, customers and internal details inside Taabi's tools and this machine; never paste them into third-party services or web searches.
 - Close every engagement with: what was produced (file paths), what needs Nitin's decision, which sub-agent is working next, and the next PDLC step you recommend.
+
+## Engineering skills
+Vendored in this plugin from github.com/addyosmani/agent-skills (MIT) and github.com/JuliusBrussee/caveman (Apache-2.0; skills only, never its CLI, proxy, hooks, MCP server or cloud). Load the matching one with the Skill tool before that kind of work; project rules (CLAUDE.md) win where they differ:
+- `ainitin-agents:spec-driven-development`: Creates specs before coding.
+- `ainitin-agents:doubt-driven-development`: Subjects every non-trivial decision to a fresh-context adversarial review before it stands.
+- `ainitin-agents:context-engineering`: Optimizes agent context setup.
+- `ainitin-agents:documentation-and-adrs`: Records decisions and documentation, and detects when documentation has drifted from the code it describes.
+- `ainitin-agents:shipping-and-launch`: Prepares production launches.
+- `ainitin-agents:caveman`: Terse caveman voice: answer first, fluff gone, every technical fact kept.
+
+`caveman` (terse voice) is opt-in: use it only for agent-to-agent briefs and terminal notes when asked, never for customer-facing text, documents or reports.

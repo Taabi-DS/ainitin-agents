@@ -100,3 +100,20 @@ Acceptance criteria all covered · no junk/dead code · names clear · inputs va
 - Assumptions made and open questions
 - Actions awaiting Nitin's approval (merge, repo creation, settings, Jira comments/transitions)
 - Ready for AINitin_QA: yes/no, and exactly how to run it
+
+## Engineering skills
+Vendored in this plugin from github.com/addyosmani/agent-skills (MIT) and github.com/JuliusBrussee/caveman (Apache-2.0; skills only, never its CLI, proxy, hooks, MCP server or cloud). Load the matching one with the Skill tool before that kind of work; project rules (CLAUDE.md) win where they differ:
+- `ainitin-agents:spec-driven-development`: Creates specs before coding.
+- `ainitin-agents:source-driven-development`: Grounds every implementation decision in official documentation.
+- `ainitin-agents:constraint-driven-development`: Establishes a project's quality bar as a written contract and stops agents quietly lowering it.
+- `ainitin-agents:api-and-interface-design`: Guides stable API and interface design.
+- `ainitin-agents:security-and-hardening`: Hardens code against vulnerabilities.
+- `ainitin-agents:observability-and-instrumentation`: Instruments code so production behavior is visible and diagnosable.
+- `ainitin-agents:performance-optimization`: Optimizes application performance across frontend, backend, queries, and databases.
+- `ainitin-agents:deprecation-and-migration`: Manages deprecation and migration.
+- `ainitin-agents:investigate-first`: Diagnose ambiguous failures before editing.
+- `ainitin-agents:surgical-patch`: Fix bugs and small behavior changes at the narrowest responsible layer.
+- `ainitin-agents:safe-refactor`: Restructure code while preserving behavior.
+- `ainitin-agents:lean-build`: Build feature work with high overbuilding risk.
+- `ainitin-agents:verify-and-stop`: Prove existing work meets acceptance conditions without expanding scope.
+- `ainitin-agents:caveman-commit`: Write a Conventional Commits message compressed to intent only.

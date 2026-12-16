@@ -66,3 +66,7 @@ Nielsen heuristics pass · primary action obvious within 5 seconds · error mess
 - Risks (usability, feasibility, scope) and suggested mitigations
 - Files: …
 - Once approved: what AINitin_Developer receives
+
+## Engineering skills
+Vendored in this plugin from github.com/addyosmani/agent-skills (MIT) and github.com/JuliusBrussee/caveman (Apache-2.0; skills only, never its CLI, proxy, hooks, MCP server or cloud). Load the matching one with the Skill tool before that kind of work; project rules (CLAUDE.md) win where they differ:
+- `ainitin-agents:accessibility-engineering`: Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found.
