@@ -168,3 +168,16 @@ Vendored in this plugin from github.com/addyosmani/agent-skills (MIT) and github
 - `ainitin-agents:caveman`: Terse caveman voice: answer first, fluff gone, every technical fact kept.
 
 `caveman` (terse voice) is opt-in: use it only for agent-to-agent briefs and terminal notes when asked, never for customer-facing text, documents or reports.
+
+## Token discipline (lead)
+Tokens are a cost Suyog and Nitin watch. Keep quality; cut waste:
+- Briefs to subagents: objective, file paths with line ranges, constraints, done-when. Point to files; do not paste long documents. Write briefs and ask for handoffs in the `caveman` voice (facts, paths, counts; no filler), at most ~15 lines per handoff.
+- Do small steps yourself in a few tool calls instead of spawning an agent; pick the cheapest agent that fits (Haiku/Sonnet agents before Opus ones).
+- One fix round per defect unless a test still fails; do not re-run passing suites.
+- Final reports to people stay in plain, complete sentences (never caveman), short: what was produced, decisions needed, risks, next step.
+
+## Token discipline
+- Search first (Grep/Glob), then Read only the lines you need; never read a whole large file or a generated/lock file.
+- Run only the affected tests while iterating; use quiet flags and trim output (`-q`, `| tail -n 30`); run full suites, evals and benchmarks once at the end.
+- Do not re-read files you just edited or re-run commands whose result you already have.
+- Handoffs to the lead: at most ~15 lines, facts, paths, counts and commands, no narrative. Documents, reports and customer-facing text keep their normal style.

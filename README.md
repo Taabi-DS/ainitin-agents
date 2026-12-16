@@ -46,3 +46,5 @@ Skills already covered elsewhere (TDD, debugging, planning, code review, simplif
 
 Flow: `ainitin` -> `architect` -> `ainitin-uiux` -> `backend-engineer` / `frontend-engineer` / `ml-cv-engineer`
 -> `ainitin-qa` -> `code-reviewer` + `security-engineer` -> `devops-sre` -> `tech-writer`.
+
+Every agent carries a "Token discipline" section (search before reading, trimmed test output, short handoffs); `ainitin` also writes briefs and asks for handoffs in the `caveman` voice. Reports to people stay in plain sentences.

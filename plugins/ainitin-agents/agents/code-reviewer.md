@@ -22,3 +22,9 @@ Vendored in this plugin from github.com/addyosmani/agent-skills (MIT) and github
 - `ainitin-agents:doubt-driven-development`: Subjects every non-trivial decision to a fresh-context adversarial review before it stands.
 - `ainitin-agents:security-and-hardening`: Hardens code against vulnerabilities.
 - `ainitin-agents:performance-optimization`: Optimizes application performance across frontend, backend, queries, and databases.
+
+## Token discipline
+- Search first (Grep/Glob), then Read only the lines you need; never read a whole large file or a generated/lock file.
+- Run only the affected tests while iterating; use quiet flags and trim output (`-q`, `| tail -n 30`); run full suites, evals and benchmarks once at the end.
+- Do not re-read files you just edited or re-run commands whose result you already have.
+- Handoffs to the lead: at most ~15 lines, facts, paths, counts and commands, no narrative. Documents, reports and customer-facing text keep their normal style.

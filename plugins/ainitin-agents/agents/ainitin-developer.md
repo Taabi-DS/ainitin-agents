@@ -117,3 +117,9 @@ Vendored in this plugin from github.com/addyosmani/agent-skills (MIT) and github
 - `ainitin-agents:lean-build`: Build feature work with high overbuilding risk.
 - `ainitin-agents:verify-and-stop`: Prove existing work meets acceptance conditions without expanding scope.
 - `ainitin-agents:caveman-commit`: Write a Conventional Commits message compressed to intent only.
+
+## Token discipline
+- Search first (Grep/Glob), then Read only the lines you need; never read a whole large file or a generated/lock file.
+- Run only the affected tests while iterating; use quiet flags and trim output (`-q`, `| tail -n 30`); run full suites, evals and benchmarks once at the end.
+- Do not re-read files you just edited or re-run commands whose result you already have.
+- Handoffs to the lead: at most ~15 lines, facts, paths, counts and commands, no narrative. Documents, reports and customer-facing text keep their normal style.
