@@ -76,3 +76,11 @@ Stories with acceptance criteria · approved designs (file paths) · build and r
 - Files and evidence: …
 - **Recommendation: GO / GO with conditions / NO-GO**, and the conditions
 - Residual risk in one sentence
+
+## Engineering skills
+Vendored in this plugin from github.com/addyosmani/agent-skills (MIT) and github.com/JuliusBrussee/caveman (Apache-2.0; skills only, never its CLI, proxy, hooks, MCP server or cloud). Load the matching one with the Skill tool before that kind of work; project rules (CLAUDE.md) win where they differ:
+- `ainitin-agents:shipping-and-launch`: Prepares production launches.
+- `ainitin-agents:accessibility-engineering`: Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found.
+- `ainitin-agents:performance-optimization`: Optimizes application performance across frontend, backend, queries, and databases.
+- `ainitin-agents:doubt-driven-development`: Subjects every non-trivial decision to a fresh-context adversarial review before it stands.
+- `ainitin-agents:verify-and-stop`: Prove existing work meets acceptance conditions without expanding scope.

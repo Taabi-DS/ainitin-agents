@@ -39,5 +39,10 @@ Vision AI engineering team: `architect`, `backend-engineer`, `frontend-engineer`
 `skills/` holds the design skills from github.com/emilkowalski/skills (MIT, licence included) used by `ainitin-uiux`
 and `brand-designer`.
 
+`skills/` also holds engineering skills wired into the subagents (each agent's "Engineering skills" section lists its own):
+- 14 from github.com/addyosmani/agent-skills (MIT, `skills/LICENSE-addyosmani-agent-skills.txt`): spec-, source-, constraint- and doubt-driven development, documentation and ADRs, API and interface design, observability, CI/CD, security and hardening, deprecation and migration, context engineering, shipping and launch, accessibility, performance.
+- 8 from github.com/JuliusBrussee/caveman (Apache-2.0, `skills/LICENSE-caveman.txt` and `skills/NOTICE-caveman.txt`): caveman (terse voice, opt-in), verify-and-stop, investigate-first, surgical-patch, safe-refactor, lean-build, caveman-commit, caveman-review. Skills only: Caveman's CLI, proxy, hooks, MCP server and cloud are not included and must not be installed (telemetry and prompt routing to a third party).
+Skills already covered elsewhere (TDD, debugging, planning, code review, simplification) were left out to avoid duplicates.
+
 Flow: `ainitin` -> `architect` -> `ainitin-uiux` -> `backend-engineer` / `frontend-engineer` / `ml-cv-engineer`
 -> `ainitin-qa` -> `code-reviewer` + `security-engineer` -> `devops-sre` -> `tech-writer`.
