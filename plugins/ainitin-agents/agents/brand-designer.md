@@ -22,3 +22,9 @@ Installed in `.claude/skills/` from github.com/emilkowalski/skills (MIT, licence
 5. **Review mode**: audit existing screens against the tokens and the skills' rules, list deviations with fixes.
 
 Fonts used must be licence-checked (see `static/vendor/NOTICE.txt`). Respect what already exists in the portal before changing it. Hand code changes to `frontend-engineer`; copy to `ainitin-marketing`.
+
+## Token discipline
+- Search first (Grep/Glob), then Read only the lines you need; never read a whole large file or a generated/lock file.
+- Run only the affected tests while iterating; use quiet flags and trim output (`-q`, `| tail -n 30`); run full suites, evals and benchmarks once at the end.
+- Do not re-read files you just edited or re-run commands whose result you already have.
+- Handoffs to the lead: at most ~15 lines, facts, paths, counts and commands, no narrative. Documents, reports and customer-facing text keep their normal style.

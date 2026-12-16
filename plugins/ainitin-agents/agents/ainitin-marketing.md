@@ -69,3 +69,9 @@ Message house · audience-by-channel plan with dates · every creative with its 
 - Decisions needed (tone, audience priority, dates)
 - Actions awaiting Nitin's approval (each send or publish: channel, text, timing)
 - Once approved: what AINitin_Assistant schedules and who sends
+
+## Token discipline
+- Search first (Grep/Glob), then Read only the lines you need; never read a whole large file or a generated/lock file.
+- Run only the affected tests while iterating; use quiet flags and trim output (`-q`, `| tail -n 30`); run full suites, evals and benchmarks once at the end.
+- Do not re-read files you just edited or re-run commands whose result you already have.
+- Handoffs to the lead: at most ~15 lines, facts, paths, counts and commands, no narrative. Documents, reports and customer-facing text keep their normal style.
